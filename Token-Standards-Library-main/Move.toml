@@ -1,0 +1,16 @@
+[package]
+name = "TokenStandardLibrary"
+version = "1.0.0"
+authors = []
+
+[addresses]
+TokenStandardLibrary = "0x90b49213138e081b40ec990cab449a9805c90e4754eab3ccf8ffc64ae9386c93"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]

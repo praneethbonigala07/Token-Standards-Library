@@ -1,0 +1,6 @@
+@echo off
+cd "c:\Users\Sajida\Desktop\New Project\frontend"
+echo Starting Token Standard Library Frontend...
+echo Please wait while the development server starts...
+npm start
+pause
